@@ -1,0 +1,75 @@
+:root {
+  /* Палитра */
+  --color-bg: #f5f3ea;
+  --color-surface: #ffffff;
+  --color-surface-alt: #eceee2;
+  --color-surface-raised: #fafaf4;
+  --color-ink: #17251c;
+  --color-ink-muted: #4b5b50;
+  --color-ink-soft: #3c4a40;
+  --color-placeholder: #6b776f;
+  --color-line: #d8dacb;
+  --color-line-strong: #7f8c83;
+  --color-primary: #1e4a33;
+  --color-primary-hover: #143524;
+  --color-primary-soft: #dfe8d8;
+  --color-accent: #d4e38a;
+  --color-accent-strong: #c2d66a;
+  --color-sage: #c3d4b5;
+  --color-on-primary: #ffffff;
+  --color-on-dark-muted: #d9e4d6;
+  --color-dark-line: rgb(255 255 255 / 0.16);
+  --color-error: #a3261c;
+  --color-success: #1e5c38;
+
+  /* Цвета макронутриентов (всегда дублируются подписью) */
+  --color-protein: #1e4a33;
+  --color-fat: #e2b045;
+  --color-carbs: #93b866;
+
+  /* Типографика */
+  --font-sans: 'Onest Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.375rem, 1.1rem + 0.8vw, 1.625rem);
+  --text-2xl: clamp(1.875rem, 1.3rem + 2.2vw, 2.875rem);
+  --text-display: clamp(2.25rem, 1.4rem + 3.4vw, 3.875rem);
+  --text-numeral: clamp(3rem, 2rem + 3.5vw, 5rem);
+  --leading-tight: 1.08;
+  --leading-snug: 1.25;
+  --leading-body: 1.6;
+
+  /* Отступы */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --section-y: clamp(3.5rem, 2.25rem + 5vw, 6.5rem);
+  --container: 1280px;
+  --gutter: clamp(1rem, 0.5rem + 2.5vw, 2rem);
+
+  /* Радиусы по иерархии: панель > карточка > элемент > чип */
+  --radius-panel: 32px;
+  --radius-card: 20px;
+  --radius-control: 14px;
+  --radius-inner: 12px;
+  --radius-tight: 10px;
+  --radius-xs: 6px;
+  --radius-pill: 999px;
+
+  --shadow-board: 0 1px 0 rgb(23 37 28 / 0.04), 0 24px 48px -24px rgb(30 74 51 / 0.28);
+  --shadow-float: 0 18px 40px -18px rgb(23 37 28 / 0.35);
+  --shadow-lift: 0 14px 28px -16px rgb(30 74 51 / 0.45);
+  --shadow-press: 0 2px 6px -2px rgb(23 37 28 / 0.4);
+
+  --header-h: 72px;
+  --duration: 180ms;
+  --duration-enter: 640ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
